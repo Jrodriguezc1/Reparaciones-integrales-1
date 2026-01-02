@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reparaciones e instalaciones eléctricas y generales</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+    h2 {
+      color: #ffd369;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      font-size: 1.05em;
+    }
+    .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+      font-size: 0.95em;
+      opacity: 0.95;
+    }
+    .card ul li::before {
+      content: "✔ ";
+      color: #ffd369;
+    }
+    .zona {
+      background: rgba(0,0,0,0.3);
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      padding: 15px 25px;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 60px;
+      font-size: 30px;
+      color: #fff;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.4);
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>⚡ Reparaciones e instalaciones eléctricas y generales</h1>
+  <p>Atención rápida y económica – trabajos garantizados</p>
+</header>
+
+<section>
+  <h2>Servicios</h2>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;">
+
+    <div class="card">
+      <span class="icon">🔧</span>
+      <strong>Reparaciones eléctricas y generales domiciliarias</strong>
+      <ul>
+        <li>Electricidad</li>
+        <li>Plomería</li>
+        <li>Pintura</li>
+        <li>Obras</li>
+        <li>Electrodomésticos</li>
+        <li>Y más</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <span class="icon">🔌</span>
+      Instalaciones eléctricas
+    </div>
+
+    <div class="card">
+      <span class="icon">⚡</span>
+      Cortocircuitos
+    </div>
+
+    <div class="card">
+      <span class="icon">📱</span>
+      Cambio de térmicas y disyuntores
+    </div>
+
+    <div class="card">
+      <span class="icon">💡</span>
+      Iluminación
+    </div>
+
+    <div class="card">
+      <span class="icon">🎛️</span>
+      Tableros eléctricos
+    </div>
+
+    <div class="card">
+      <span class="icon">🚰</span>
+      Bombas y electrodomésticos
+    </div>
+
+    <div class="card">
+      <span class="icon">⏰</span>
+      Urgencias 24 hs
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Zona de trabajo</h2>
+  <div class="zona">
+    Capital Federal y Gran Buenos Aires
+  </div>
+</section>
+
+<section>
+  <h2>Trabajos realizados</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;">
+    <img src="https://via.placeholder.com/400x300?text=Trabajo+1" style="width:100%;border-radius:15px;">
+    <img src="https://via.placeholder.com/400x300?text=Trabajo+2" style="width:100%;border-radius:15px;">
+  </div>
+</section>
+
+<section style="text-align:center">
+  <h2>Contacto inmediato</h2>
+  <a class="whatsapp-btn" href="https://wa.me/541135801349" target="_blank">
+    📲 Contactar por WhatsApp
+  </a>
+</section>
+
+<footer>
+  © 2026 – Reparaciones e instalaciones eléctricas y generales
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/541135801349">📲</a>
+
+</body>
+</html>
